@@ -7,7 +7,7 @@ name = "cuda-mandelbrot"
 version = "0.1.0"
 description = "A Vibe-coded CUDA-accelerated Mandelbrot set visualizer"
 authors = [
-    { name = "Jonathan Wurtz" }
+    { name = "Jonathan Wurtz", email="jonathan.wurtz@gmail.com }
 ]
 readme = "README.md"
 requires-python = ">=3.8"
