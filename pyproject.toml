@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuda-mandelbrot"
+version = "0.1.0"
+description = "A Vibe-coded CUDA-accelerated Mandelbrot set visualizer"
+authors = [
+    { name = "Jonathan Wurtz" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
+
+[project.optional-dependencies]
+develop = [
+    "pytest",
+    "black",
+    "mypy"
+]
+
+[tool.setuptools.packages.find]
+where = ["python"]

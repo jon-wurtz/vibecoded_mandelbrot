@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: Configure",
+      "type": "shell",
+      "command": "cmake -B build",
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: Build",
+      "type": "shell",
+      "command": "cmake --build build --config Release",
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "CMake: Configure",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Run: smoke test",
+      "type": "shell",
+      "command": ".\\build\\bin\\Release\\mandelbrot_test.exe",
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "CMake: Build",
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run: Python visualiser",
+      "type": "shell",
+      "command": "python python\\mandelbrot_runner.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "CMake: Build",
+      "group": "test",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}

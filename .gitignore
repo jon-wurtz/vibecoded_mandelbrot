@@ -1,0 +1,53 @@
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# C/C++/CUDA build artifacts
+build/
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.exe
+*.app
+*.out
+*.log
+*.ptx
+*.cubin
+*.cuobjdump
+*.nvcc*
+
+# Visual Studio files
+*.vcxproj*
+*.sln
+*.filters
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+.env/
+ENV/
+
+# Misc
+*.swp
+*.bak
+*.tmp
